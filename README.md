@@ -15,7 +15,15 @@ Open **[anchia-hsu.github.io/solid-visualizer/](https://anchia-hsu.github.io/sol
 3. Quit any older copy, open the DMG, drag **Calculus Solid Visualizer** to **Applications** and eject the disk image. Open the app from Applications.
 4. For v1.0.4 or earlier, use the DMG once to switch to public updates. Starting with v1.0.5, **Settings → Check for Updates…** checks anonymously. Only **Update** starts the download. Save your equations before restarting.
 
-**Mac security** · The current build is ad hoc signed and has not been notarized by Apple. macOS may block it. You can use the [web app](https://anchia-hsu.github.io/solid-visualizer/) without changing any security settings. [Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445)
+#### First launch · Apple can’t verify that the app is free of malware
+
+This build is ad hoc signed and Apple has not notarized it. Follow these steps **only if you trust the source and the DMG’s SHA-256 matches the release page**. If macOS says the app **will damage your computer**, contains malware or is damaged, stop and do not open it.
+
+1. In **Applications**, double-click **Calculus Solid Visualizer**. If you see the verification warning, click **Done** or **Cancel** to dismiss it.
+2. Open the **Apple menu → System Settings → Privacy & Security**. Scroll down to **Security** and locate **Calculus Solid Visualizer**.
+3. Click **Open Anyway** for this app. If prompted, authenticate on your Mac and click **Open** to confirm.
+
+**Can’t find Open Anyway?** [Apple says the button is available for about an hour](https://support.apple.com/en-us/guide/mac-help/mh40616/mac) after a blocked launch. Try opening the app from Applications again, then return to Privacy & Security. If the button is still missing or you’re unsure, use the [web app](https://anchia-hsu.github.io/solid-visualizer/). [Apple’s guide to opening apps safely](https://support.apple.com/en-us/102445)
 
 ---
 
@@ -28,4 +36,12 @@ Open **[anchia-hsu.github.io/solid-visualizer/](https://anchia-hsu.github.io/sol
 - **核對及安裝**　在「終端機」輸入 `shasum -a 256` 和一個空格，拖入 DMG 後按 Return。若 SHA-256 與發行頁不同，請勿開啟。確認相符後結束舊版，開啟 DMG，將 App 拖到「應用程式」，退出磁碟映像檔。
 - **更新**　v1.0.4 或更早版本請先用 DMG 安裝一次。自 v1.0.5 起可從「設定 → 檢查更新」匿名檢查。按「更新」才會下載，重新啟動前請先記下方程式。
 
-**安全提醒**　目前 Mac 版使用 ad hoc 簽署，尚未經 Apple 公證，系統可能阻擋開啟。可直接使用[網頁版](https://anchia-hsu.github.io/solid-visualizer/)，無須更改安全設定。[Apple 的安全開啟說明](https://support.apple.com/zh-tw/102445)
+#### 首次開啟時，Apple 無法驗證 App 是否含有惡意軟體
+
+目前 Mac 版使用 ad hoc 簽署，尚未經 Apple 公證。**只有在信任下載來源，且 DMG 的 SHA-256 與發行頁相符時，才依照以下步驟操作。** 如果 macOS 明確警告 App 會損害電腦、含有惡意軟體或已損毀，請勿開啟。
+
+1. 在「應用程式」中按兩下 **Calculus Solid Visualizer**。若出現無法驗證的提示，按「完成」或「取消」關閉提示。
+2. 點選左上角的 **Apple 選單 → 系統設定 → 隱私權與安全性**。向下捲動到「安全性」，找到 **Calculus Solid Visualizer**。
+3. 按該 App 旁的 **「強制打開」**。若系統要求，請在 Mac 上完成身分驗證，再按「打開」確認。
+
+**找不到「強制打開」？** [Apple 說明此按鈕會在嘗試開啟後顯示約一小時](https://support.apple.com/zh-tw/guide/mac-help/mh40616/mac)。可回到「應用程式」再開啟一次，然後重新查看「隱私權與安全性」。若仍找不到按鈕或不確定來源，請使用[網頁版](https://anchia-hsu.github.io/solid-visualizer/)。[Apple 的安全開啟說明](https://support.apple.com/zh-tw/102445)
